@@ -3,7 +3,7 @@
 ## Fakultet elektrotehnike i računarstva
 # GearShare
 
-##### Tim: <G02.3>
+##### Tim: G02.3
 ##### Ime tima: Patuljci
 
 ##### Nastavnik: Vlado Sruk
