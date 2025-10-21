@@ -15,6 +15,7 @@
 > * Izrada Discord servera
 > * Određivanje funkcionalnih i nefunkcionalnih zahtjeva
 > * Određivanje imena tima
+> * Konačna podjela članova tima po ulogama
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
