@@ -1,25 +1,20 @@
-TO DO 
-
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
+# Sastanci
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 8. listopada 2025.
+* Prisustvovali: Iva Šuker, Petar Marinović, Robert Takač, Andrija Barin, Luka Baršić, Fran Matijević
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * Upoznavanje članova tima
+> * Opis projektnog zadatka
+> * Prijedlog podjele članova tima po ulogama
+> * Izrada WhatsApp grupe
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 15. listopada 2025.
+* Prisustvovali: Iva Šuker, Petar Marinović, Robert Takač, Andrija Barin, Luka Baršić, Fran Matijević
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * Izrada GitHub repozitorija
+> * Izrada Discord servera
+> * Određivanje funkcionalnih i nefunkcionalnih zahtjeva
+> * Određivanje imena tima
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
