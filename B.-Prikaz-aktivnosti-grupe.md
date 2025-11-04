@@ -1,6 +1,6 @@
 # Sastanci
 1. sastanak
-* Datum: u ovom formatu: 8. listopada 2025.
+* Datum: 8. listopada 2025.
 * Prisustvovali: Iva Šuker, Petar Marinović, Robert Takač, Andrija Barin, Luka Baršić, Fran Matijević
 * Teme sastanka:
 > * Upoznavanje članova tima
@@ -8,7 +8,7 @@
 > * Prijedlog podjele članova tima po ulogama
 > * Izrada WhatsApp grupe
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
+* Datum: 15. listopada 2025.
 * Prisustvovali: Iva Šuker, Petar Marinović, Robert Takač, Andrija Barin, Luka Baršić, Fran Matijević
 * Teme sastanka:
 > * Izrada GitHub repozitorija
@@ -16,6 +16,12 @@
 > * Određivanje funkcionalnih i nefunkcionalnih zahtjeva
 > * Određivanje imena tima
 > * Konačna podjela članova tima po ulogama
+3. sastanak
+* Datum: 22. listopada 2025.
+* Prisustvovali: Iva Šuker, Petar Marinović, Robert Takač, Andrija Barin, Luka Baršić, Fran Matijević
+* Teme sastanka:
+> * Provjera napisanih funkcionalnih i nefunkcionalnih zahtjeva s asistentom
+> * Dogovor o tehnologijama koje će se koristiti
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
